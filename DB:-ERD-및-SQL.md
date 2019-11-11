@@ -1,5 +1,5 @@
 ![image](https://user-images.githubusercontent.com/50271884/68395085-6a73c580-01b2-11ea-8899-6667cba92d11.png)
-
+```sql
 DROP SEQUENCE iid_sequence;
 
 CREATE SEQUENCE iid_sequence
@@ -174,6 +174,6 @@ ALTER TABLE users_recipe
 
 ALTER TABLE recipe_procedure
 	ADD (CONSTRAINT R_24 FOREIGN KEY (recipe_id) REFERENCES recipe_info (recipe_id));
-
+```
 
 ![image](https://user-images.githubusercontent.com/50273050/68386109-b583dd80-019e-11ea-9bb3-3b7df9a0595f.png)
