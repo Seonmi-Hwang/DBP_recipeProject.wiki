@@ -72,9 +72,8 @@ CREATE TABLE member
 	pw                   CHAR(18) NOT NULL ,
 	email_id             VARCHAR2(40) NOT NULL  CONSTRAINT  emailCheck CHECK (email_id like '%_@_%._%')
 );
-> 이메일 체크 제약조건은 테이블 생성할 때 하지 않고 나중에 추가함
-
-> ALTER TABLE member ADD CONSTRAINT  email_check CHECK (email_id like '%_@%_.%_');
+// 이메일 체크 제약조건은 테이블 생성할 때 하지 않고 나중에 추가함
+// ALTER TABLE member ADD CONSTRAINT  email_check CHECK (email_id like '%_@%_.%_');
 
 CREATE UNIQUE INDEX XPKmembers ON member
 (member_id   ASC);
