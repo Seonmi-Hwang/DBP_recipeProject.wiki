@@ -1,8 +1,5 @@
 Git 사용하면서 도움이 된 사이트나 관련 매뉴얼을 정리하는 페이지입니다.  
 
-## Git 문제 해결 방법
-- [병합 할 때 발생하는 충돌 해결](https://backlog.com/git-tutorial/kr/stepup/stepup2_7.html)  
-  
 ## Commit Message 규칙
 "키워드: 명령조의 메시지(끝에 . 찍지 말기)"
 
@@ -21,4 +18,5 @@ ex2) git commit -m "UserClass
 ## 참고 사이트  
 - [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속](https://meetup.toast.com/posts/106)  
 - [효율적인 git 커밋 메시지 작성](http://story.haezoom.com/?p=936)  
+
   
