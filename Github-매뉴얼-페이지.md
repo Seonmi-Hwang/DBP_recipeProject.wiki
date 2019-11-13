@@ -18,5 +18,5 @@ ex2) git commit -m "UserClass
 ## 참고 사이트  
 - [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속](https://meetup.toast.com/posts/106)  
 - [효율적인 git 커밋 메시지 작성](http://story.haezoom.com/?p=936)  
-
+- [.gitignore 적용하기](https://hyesunzzang.tistory.com/61)
   
