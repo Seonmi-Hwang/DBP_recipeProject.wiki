@@ -1,4 +1,8 @@
 ![image](https://user-images.githubusercontent.com/50271884/68395085-6a73c580-01b2-11ea-8899-6667cba92d11.png)
+
+## 시퀀스 정보
+![image](https://user-images.githubusercontent.com/50271884/69131976-88b4bc00-0af6-11ea-8b96-1d8f6816e841.png)
+  
 ```sql
 DROP SEQUENCE iid_sequence;
 
